@@ -1,0 +1,7 @@
+.env
+screenshots/
+reports/
+productivity.db
+__pycache__/
+*.pyc
+.DS_Store
